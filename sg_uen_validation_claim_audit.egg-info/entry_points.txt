@@ -1,0 +1,2 @@
+[console_scripts]
+sg-uen-validation-claim-audit = sg_uen_validation_claim_audit.audit:main
